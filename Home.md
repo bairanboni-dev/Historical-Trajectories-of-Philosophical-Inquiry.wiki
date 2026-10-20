@@ -1,6 +1,8 @@
 Historical Trajectories of Philosophical Inquiry: 
 From Classical Cosmology to Early Modern Epistemology
+
 By Dr. Bonifacio P. Bairan
+MDiv, MPSA, EdD, DPSSG
 
 Abstract
 
